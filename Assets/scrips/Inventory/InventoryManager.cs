@@ -1,31 +1,78 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class InventoryManager : MonoBehaviour
 {
-    public GameObject InventoryMenu;
+    [Header("Inventory UI")]
+    [SerializeField] private GameObject inventoryMenu;
+
+    [SerializeField] private Transform inventoryPanel;
+
+    [SerializeField] private GameObject inventorySlotPrefab;
+
+    [Header("Reference")]
+    [SerializeField] private PlayerInventory playerInventory;
 
     private bool menuActivated;
 
-    void Start()
+    private readonly List<GameObject> spawnedSlots = new();
+
+    private void Awake()
     {
-        InventoryMenu.SetActive(false);
-        menuActivated = false;
+        if (playerInventory == null)
+        {
+            Debug.LogError("PlayerInventory chưa được gán trong Inspector!");
+        }
     }
 
-    void Update()
+    private void Start()
+    {
+        inventoryMenu.SetActive(false);
+
+        PlayerInventory.OnInventoryChanged += RefreshUI;
+    }
+
+    private void OnDestroy()
+    {
+        PlayerInventory.OnInventoryChanged -= RefreshUI;
+    }
+
+    private void Update()
     {
         if (Input.GetKeyDown(KeyCode.I))
         {
+            menuActivated = !menuActivated;
+
+            inventoryMenu.SetActive(menuActivated);
+
             if (menuActivated)
-            {
-                InventoryMenu.SetActive(false);
-                menuActivated = false;
-            }
-            else
-            {
-                InventoryMenu.SetActive(true);
-                menuActivated = true;
-            }
+                RefreshUI();
+        }
+    }
+
+    private void RefreshUI()
+    {
+        foreach (GameObject obj in spawnedSlots)
+            Destroy(obj);
+
+        spawnedSlots.Clear();
+
+        foreach (InventoryItem item in playerInventory.Items)
+        {
+            ItemData data = playerInventory.GetItemDataById(item.id);
+
+            if (data == null)
+                continue;
+
+            GameObject slotObj = Instantiate(
+                inventorySlotPrefab,
+                inventoryPanel);
+
+            InventorySlot slot = slotObj.GetComponent<InventorySlot>();
+
+            slot.Setup(data, item.quantity);
+
+            spawnedSlots.Add(slotObj);
         }
     }
 }

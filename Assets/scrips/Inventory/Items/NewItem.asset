@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7775df3a4d37e014ea4b423a6410b924, type: 3}
+  m_Name: NewItem
+  m_EditorClassIdentifier: 
+  id: 0
+  itemName: 
+  description: 
+  icon: {fileID: -5868964923412632748, guid: c881474f2fc09d9418c3ae5255fb0d05, type: 3}
+  category: 2
+  equipmentSlot: 0
+  isStackable: 0
+  maxStack: 1
+  isConsumable: 0
+  damageType: 0
+  physicalDamage: 0
+  magicalDamage: 0
+  accuracyModifier: 0
+  criticalChance: 0
+  dismemberChance: 0
+  damageReduction: 0
+  headDamageReduction: 0
+  torsoDamageReduction: 0
+  trapDamageReduction: 0
+  healAmount: 0
+  mindRecovery: 0
+  hungerRecovery: 0
+  canStopBleeding: 0
+  canTreatPoison: 0
+  canAmputate: 0
+  canUnlockChest: 0
+  canUnlockDoor: 0
+  canCreateCampfire: 0
+  canIncreaseVision: 0
+  canCreateNoise: 0
+  effectDuration: 0

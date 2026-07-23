@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: c881474f2fc09d9418c3ae5255fb0d05
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5868964923412632748
+    second: Magic_Book-removebg-preview_0
+  - first:
+      213: 6138968300725833364
+    second: Magic_Book-removebg-preview_1
+  - first:
+      213: 5745133765961957614
+    second: Magic_Book-removebg-preview_2
+  - first:
+      213: -142500076116374833
+    second: Magic_Book-removebg-preview_3
+  - first:
+      213: 2868716416122103195
+    second: Magic_Book-removebg-preview_4
+  - first:
+      213: -5737566114371872115
+    second: Magic_Book-removebg-preview_5
+  - first:
+      213: -237589218540114806
+    second: Magic_Book-removebg-preview_6
+  - first:
+      213: -7525808985542075178
+    second: Magic_Book-removebg-preview_7
+  - first:
+      213: -3053540998917447929
+    second: Magic_Book-removebg-preview_8
+  - first:
+      213: -1970661931184049040
+    second: Magic_Book-removebg-preview_9
+  - first:
+      213: -6602747814251129830
+    second: Magic_Book-removebg-preview_10
+  - first:
+      213: 7931221538157424490
+    second: Magic_Book-removebg-preview_11
+  - first:
+      213: -2573559574718164964
+    second: Magic_Book-removebg-preview_12
+  - first:
+      213: 9166789284773532674
+    second: Magic_Book-removebg-preview_13
+  - first:
+      213: -8556360669515786011
+    second: Magic_Book-removebg-preview_14
+  - first:
+      213: 6171957037713407208
+    second: Magic_Book-removebg-preview_15
+  - first:
+      213: -2019702541293486396
+    second: Magic_Book-removebg-preview_16
+  - first:
+      213: -8700026584395473473
+    second: Magic_Book-removebg-preview_17
+  - first:
+      213: 7197763538876157497
+    second: Magic_Book-removebg-preview_18
+  - first:
+      213: 3448773528092372685
+    second: Magic_Book-removebg-preview_19
+  - first:
+      213: 8648889374767548909
+    second: Magic_Book-removebg-preview_20
+  - first:
+      213: -4533450586842720005
+    second: Magic_Book-removebg-preview_21
+  - first:
+      213: -5139774893020856433
+    second: Magic_Book-removebg-preview_22
+  - first:
+      213: -6706788886745992855
+    second: Magic_Book-removebg-preview_23
+  - first:
+      213: -6578632376420120862
+    second: Magic_Book-removebg-preview_24
+  - first:
+      213: -6456535207122631342
+    second: Magic_Book-removebg-preview_25
+  - first:
+      213: -7290339049770327017
+    second: Magic_Book-removebg-preview_26
+  - first:
+      213: -5473988720157404471
+    second: Magic_Book-removebg-preview_27
+  - first:
+      213: 2758463341452669880
+    second: Magic_Book-removebg-preview_28
+  - first:
+      213: 8563731743733220943
+    second: Magic_Book-removebg-preview_29
+  - first:
+      213: -5491006865455123081
+    second: Magic_Book-removebg-preview_30
+  - first:
+      213: -6453047616050308718
+    second: Magic_Book-removebg-preview_31
+  - first:
+      213: 1962097882797527492
+    second: Magic_Book-removebg-preview_32
+  - first:
+      213: 5142121752821461417
+    second: Magic_Book-removebg-preview_33
+  - first:
+      213: -6388416640417312367
+    second: Magic_Book-removebg-preview_34
+  - first:
+      213: 5197102192984052803
+    second: Magic_Book-removebg-preview_35
+  - first:
+      213: -7453196279732767517
+    second: Magic_Book-removebg-preview_36
+  - first:
+      213: 6016819054964478569
+    second: Magic_Book-removebg-preview_37
+  - first:
+      213: -8495383001695920930
+    second: Magic_Book-removebg-preview_38
+  - first:
+      213: 1513927708721094252
+    second: Magic_Book-removebg-preview_39
+  - first:
+      213: -2917609112147359102
+    second: Magic_Book-removebg-preview_40
+  - first:
+      213: -3876980346254736996
+    second: Magic_Book-removebg-preview_41
+  - first:
+      213: -4807861488785603700
+    second: Magic_Book-removebg-preview_42
+  - first:
+      213: -8846415822376725694
+    second: Magic_Book-removebg-preview_43
+  - first:
+      213: -4711354558356874498
+    second: Magic_Book-removebg-preview_44
+  - first:
+      213: -903020896083445809
+    second: Magic_Book-removebg-preview_45
+  - first:
+      213: -154683660299077032
+    second: Magic_Book-removebg-preview_46
+  - first:
+      213: 1584625129940227404
+    second: Magic_Book-removebg-preview_47
+  - first:
+      213: 7753308502995026257
+    second: Magic_Book-removebg-preview_48
+  - first:
+      213: 8624563787276742198
+    second: Magic_Book-removebg-preview_49
+  - first:
+      213: 4528709746039579703
+    second: Magic_Book-removebg-preview_50
+  - first:
+      213: 6501730457384491998
+    second: Magic_Book-removebg-preview_51
+  - first:
+      213: -253029269374078879
+    second: Magic_Book-removebg-preview_52
+  - first:
+      213: -5607870589526527461
+    second: Magic_Book-removebg-preview_53
+  - first:
+      213: -5747670287153185660
+    second: Magic_Book-removebg-preview_54
+  - first:
+      213: 5785799171685529272
+    second: Magic_Book-removebg-preview_55
+  - first:
+      213: 1668033508284657135
+    second: Magic_Book-removebg-preview_56
+  - first:
+      213: -977062955642663878
+    second: Magic_Book-removebg-preview_57
+  - first:
+      213: 5772498817792325340
+    second: Magic_Book-removebg-preview_58
+  - first:
+      213: 4321822570367894404
+    second: Magic_Book-removebg-preview_59
+  - first:
+      213: -36380701379571707
+    second: Magic_Book-removebg-preview_60
+  - first:
+      213: 6860361336781892152
+    second: Magic_Book-removebg-preview_61
+  - first:
+      213: -3715889927595853913
+    second: Magic_Book-removebg-preview_62
+  - first:
+      213: 2920745505815637609
+    second: Magic_Book-removebg-preview_63
+  - first:
+      213: 7254631915218775629
+    second: Magic_Book-removebg-preview_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 477
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b23cc4f7f3d8ea0800000000000000
+      internalID: -5868964923412632748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 477
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e8524d42ff13550800000000000000
+      internalID: 6138968300725833364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 477
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0c34b98b0dabf40800000000000000
+      internalID: 5745133765961957614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 476
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca0e9e8fecb50ef0800000000000000
+      internalID: -142500076116374833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 476
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b952a40a16abfc720800000000000000
+      internalID: 2868716416122103195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 476
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8adb8594021060b0800000000000000
+      internalID: -5737566114371872115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 477
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c24725dd9e3bcf0800000000000000
+      internalID: -237589218540114806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 477
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc5251e994fe8790800000000000000
+      internalID: -7525808985542075178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 416
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f1f6cc3a4af95d0800000000000000
+      internalID: -3053540998917447929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 415
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074b3632a6dc6a4e0800000000000000
+      internalID: -1970661931184049040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 416
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14131688d35e54a0800000000000000
+      internalID: -6602747814251129830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 416
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fecc0b7fb511e60800000000000000
+      internalID: 7931221538157424490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 416
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c105e9cb331e84cd0800000000000000
+      internalID: -2573559574718164964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 416
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20498c9694af63f70800000000000000
+      internalID: 9166789284773532674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 416
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8536bfd43b14980800000000000000
+      internalID: -8556360669515786011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 416
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec31e1b93237a550800000000000000
+      internalID: 6171957037713407208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 357
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce7f325d3398f3e0800000000000000
+      internalID: -2019702541293486396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 355
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd17ac8aeb434780800000000000000
+      internalID: -8700026584395473473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 355
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ec8ff9dc793e360800000000000000
+      internalID: 7197763538876157497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 356
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce67bc50418cdf20800000000000000
+      internalID: 3448773528092372685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 353
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de98ba40017070870800000000000000
+      internalID: 8648889374767548909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 354
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf81474e5b2f511c0800000000000000
+      internalID: -4533450586842720005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 354
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f350c67f9dba8b0800000000000000
+      internalID: -5139774893020856433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 356
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961b7f5aa03bce2a0800000000000000
+      internalID: -6706788886745992855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 296
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6489f65b004b4a0800000000000000
+      internalID: -6578632376420120862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 296
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25507a3ff67c566a0800000000000000
+      internalID: -6456535207122631342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 296
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714e746924383da90800000000000000
+      internalID: -7290339049770327017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 296
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2d58ee24c7804b0800000000000000
+      internalID: -5473988720157404471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 298
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b339394bc7084620800000000000000
+      internalID: 2758463341452669880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 295
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4684f8f5ac78d670800000000000000
+      internalID: 8563731743733220943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 296
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775f05539560cc3b0800000000000000
+      internalID: -5491006865455123081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 296
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299d3a6026b2276a0800000000000000
+      internalID: -6453047616050308718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 236
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c151b6f0a5ca3b10800000000000000
+      internalID: 1962097882797527492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 234
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a17bb47d7c7c5740800000000000000
+      internalID: 5142121752821461417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 236
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1915bbea9e8c757a0800000000000000
+      internalID: -6388416640417312367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 235
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344d73ab8e0df1840800000000000000
+      internalID: 5197102192984052803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 235
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4f349e87de09890800000000000000
+      internalID: -7453196279732767517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 234
+        width: 32
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96295f05d09008350800000000000000
+      internalID: 6016819054964478569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 236
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcd501ab265a1a80800000000000000
+      internalID: -8495383001695920930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 235
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e11fdda3d820510800000000000000
+      internalID: 1513927708721094252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 178
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a830d78f19287d0800000000000000
+      internalID: -2917609112147359102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 178
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91c05c8ae2323ac0800000000000000
+      internalID: -3876980346254736996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 176
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8347a7f27b074db0800000000000000
+      internalID: -4807861488785603700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 178
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24317db0ea73b3580800000000000000
+      internalID: -8846415822376725694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 178
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa9832bdf7ed9eb0800000000000000
+      internalID: -4711354558356874498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 180
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7f0388743d773f0800000000000000
+      internalID: -903020896083445809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 177
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85af05fc7047addf0800000000000000
+      internalID: -154683660299077032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 178
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c459e34f828bdf510800000000000000
+      internalID: 1584625129940227404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 118
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151c8033109499b60800000000000000
+      internalID: 7753308502995026257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 121
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ee353d11b90b770800000000000000
+      internalID: 8624563787276742198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 119
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734e987158539de30800000000000000
+      internalID: 4528709746039579703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 118
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb9db14769ca3a50800000000000000
+      internalID: 6501730457384491998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_52
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 119
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1607e29583f0d7cf0800000000000000
+      internalID: -253029269374078879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_53
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 118
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1239ec1967dc22b0800000000000000
+      internalID: -5607870589526527461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_54
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 119
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48cba28835c2c30b0800000000000000
+      internalID: -5747670287153185660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_55
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 118
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6b01231b94b4050800000000000000
+      internalID: 5785799171685529272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_56
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed61ce53ab062710800000000000000
+      internalID: 1668033508284657135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_57
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 65
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cc9b52b66c072f0800000000000000
+      internalID: -977062955642663878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_58
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 64
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6bfdc37190c1050800000000000000
+      internalID: 5772498817792325340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_59
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 65
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4834b01dab23afb30800000000000000
+      internalID: 4321822570367894404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_60
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 66
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5005791e1ffbe7ff0800000000000000
+      internalID: -36380701379571707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_61
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 65
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a65bdb946e43f50800000000000000
+      internalID: 6860361336781892152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_62
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 66
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a772396cc18e6cc0800000000000000
+      internalID: -3715889927595853913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_63
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 66
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ea5711092988820800000000000000
+      internalID: 2920745505815637609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Book-removebg-preview_64
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 11
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ea3da4a41ada460800000000000000
+      internalID: 7254631915218775629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dfe65b30003c19b44a964c09f99a2d1c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Book-removebg-preview_0: -5868964923412632748
+      Magic_Book-removebg-preview_1: 6138968300725833364
+      Magic_Book-removebg-preview_10: -6602747814251129830
+      Magic_Book-removebg-preview_11: 7931221538157424490
+      Magic_Book-removebg-preview_12: -2573559574718164964
+      Magic_Book-removebg-preview_13: 9166789284773532674
+      Magic_Book-removebg-preview_14: -8556360669515786011
+      Magic_Book-removebg-preview_15: 6171957037713407208
+      Magic_Book-removebg-preview_16: -2019702541293486396
+      Magic_Book-removebg-preview_17: -8700026584395473473
+      Magic_Book-removebg-preview_18: 7197763538876157497
+      Magic_Book-removebg-preview_19: 3448773528092372685
+      Magic_Book-removebg-preview_2: 5745133765961957614
+      Magic_Book-removebg-preview_20: 8648889374767548909
+      Magic_Book-removebg-preview_21: -4533450586842720005
+      Magic_Book-removebg-preview_22: -5139774893020856433
+      Magic_Book-removebg-preview_23: -6706788886745992855
+      Magic_Book-removebg-preview_24: -6578632376420120862
+      Magic_Book-removebg-preview_25: -6456535207122631342
+      Magic_Book-removebg-preview_26: -7290339049770327017
+      Magic_Book-removebg-preview_27: -5473988720157404471
+      Magic_Book-removebg-preview_28: 2758463341452669880
+      Magic_Book-removebg-preview_29: 8563731743733220943
+      Magic_Book-removebg-preview_3: -142500076116374833
+      Magic_Book-removebg-preview_30: -5491006865455123081
+      Magic_Book-removebg-preview_31: -6453047616050308718
+      Magic_Book-removebg-preview_32: 1962097882797527492
+      Magic_Book-removebg-preview_33: 5142121752821461417
+      Magic_Book-removebg-preview_34: -6388416640417312367
+      Magic_Book-removebg-preview_35: 5197102192984052803
+      Magic_Book-removebg-preview_36: -7453196279732767517
+      Magic_Book-removebg-preview_37: 6016819054964478569
+      Magic_Book-removebg-preview_38: -8495383001695920930
+      Magic_Book-removebg-preview_39: 1513927708721094252
+      Magic_Book-removebg-preview_4: 2868716416122103195
+      Magic_Book-removebg-preview_40: -2917609112147359102
+      Magic_Book-removebg-preview_41: -3876980346254736996
+      Magic_Book-removebg-preview_42: -4807861488785603700
+      Magic_Book-removebg-preview_43: -8846415822376725694
+      Magic_Book-removebg-preview_44: -4711354558356874498
+      Magic_Book-removebg-preview_45: -903020896083445809
+      Magic_Book-removebg-preview_46: -154683660299077032
+      Magic_Book-removebg-preview_47: 1584625129940227404
+      Magic_Book-removebg-preview_48: 7753308502995026257
+      Magic_Book-removebg-preview_49: 8624563787276742198
+      Magic_Book-removebg-preview_5: -5737566114371872115
+      Magic_Book-removebg-preview_50: 4528709746039579703
+      Magic_Book-removebg-preview_51: 6501730457384491998
+      Magic_Book-removebg-preview_52: -253029269374078879
+      Magic_Book-removebg-preview_53: -5607870589526527461
+      Magic_Book-removebg-preview_54: -5747670287153185660
+      Magic_Book-removebg-preview_55: 5785799171685529272
+      Magic_Book-removebg-preview_56: 1668033508284657135
+      Magic_Book-removebg-preview_57: -977062955642663878
+      Magic_Book-removebg-preview_58: 5772498817792325340
+      Magic_Book-removebg-preview_59: 4321822570367894404
+      Magic_Book-removebg-preview_6: -237589218540114806
+      Magic_Book-removebg-preview_60: -36380701379571707
+      Magic_Book-removebg-preview_61: 6860361336781892152
+      Magic_Book-removebg-preview_62: -3715889927595853913
+      Magic_Book-removebg-preview_63: 2920745505815637609
+      Magic_Book-removebg-preview_64: 7254631915218775629
+      Magic_Book-removebg-preview_7: -7525808985542075178
+      Magic_Book-removebg-preview_8: -3053540998917447929
+      Magic_Book-removebg-preview_9: -1970661931184049040
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

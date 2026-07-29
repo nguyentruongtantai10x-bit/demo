@@ -1,17 +1,20 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EnemyMove : MonoBehaviour
 {
     public float speed = 2f;
-    public float minX;
-    public float maxX;
-    public float minY;
-    public float maxY;
+    public float minX, maxX, minY, maxY;
     public LayerMask obstacleLayer;
     public float checkDistance = 0.4f;
     public float detectRadius = 5f;
     public float vongnho = 0.5f;
     public float thoiGianDiToiThieu = 1.2f;
+    public float thoiGianDoiHuongMax = 5f;
+
+    [Header("Phát Hiện Kẹt")]
+    public float nguongKet = 0.05f;
+    public float thoiGianKiemTraKet = 0.3f;
 
     private Rigidbody2D rb;
     private Vector2 moveDir;
@@ -20,6 +23,18 @@ public class EnemyMove : MonoBehaviour
     private float currentSpeed;
     private string currentState;
     private float thoiGianHuong;
+    private Vector2 lastPosition;
+    private float demKiemTraKet;
+    private bool dangChuyenScene = false;
+
+    // ── Dùng vị trí spawn làm ID cố định ────────────────
+    // Lưu vị trí ban đầu của Enemy khi scene load
+    // vì GetInstanceID thay đổi mỗi lần load lại
+    public static Vector2 viTriEnemyCanXoa = new Vector2(float.MaxValue, float.MaxValue);
+    public static bool coEnemyCanXoa = false;
+    private const float nguongNhanDang = 0.1f; // Sai số cho phép khi so sánh vị trí
+    private Vector2 viTriSpawn; // Vị trí gốc lúc scene mới load
+    // ────────────────────────────────────────────────────
 
     void Start()
     {
@@ -28,79 +43,120 @@ public class EnemyMove : MonoBehaviour
         currentSpeed = speed;
         player = FindFirstObjectByType<MainConTroller>();
         ChooseDirection();
-        thoiGianHuong = thoiGianDiToiThieu;
+        ResetThoiGian();
+        lastPosition = rb.position;
+        demKiemTraKet = thoiGianKiemTraKet;
+
+        // Ghi nhớ vị trí spawn làm ID
+        viTriSpawn = rb.position;
+
+        // Nếu đây là Enemy cần xóa → tự hủy ngay
+        if (coEnemyCanXoa &&
+            Vector2.Distance(viTriSpawn, viTriEnemyCanXoa) < nguongNhanDang)
+        {
+            coEnemyCanXoa = false;
+            viTriEnemyCanXoa = new Vector2(float.MaxValue, float.MaxValue);
+            Destroy(gameObject);
+            return;
+        }
     }
 
     void Update()
     {
-        bool foundPlayer = DetectPlayer();
+        if (dangChuyenScene)
+        {
+            rb.linearVelocity = Vector2.zero;
+            anim.speed = 0;
+            return;
+        }
 
+        rb.linearVelocity = moveDir * currentSpeed;
         anim.speed = currentSpeed > 0 ? 1 : 0;
+
+        bool foundPlayer = DetectPlayer();
 
         if (!foundPlayer)
         {
+            demKiemTraKet -= Time.deltaTime;
+            if (demKiemTraKet <= 0)
+            {
+                if (BiKet()) QuayNguoc();
+                lastPosition = rb.position;
+                demKiemTraKet = thoiGianKiemTraKet;
+            }
+
             thoiGianHuong -= Time.deltaTime;
-            if (thoiGianHuong <= 0 && NeedChangeDirection())
+            if (thoiGianHuong <= 0 || NeedChangeDirection())
             {
                 ChooseDirection();
-                thoiGianHuong = thoiGianDiToiThieu;
+                ResetThoiGian();
             }
         }
 
         UpdateAnim();
     }
 
-    void FixedUpdate()
+    // Gọi từ MainConTroller khi va chạm
+    public void DungLai()
     {
-        // Đã sửa tương thích mọi bản Unity
-        rb.linearVelocity = moveDir * currentSpeed;
+        dangChuyenScene = true;
+        rb.linearVelocity = Vector2.zero;
+        anim.speed = 0;
+
+        // Lưu vị trí spawn của mình làm dấu nhận dạng
+        viTriEnemyCanXoa = viTriSpawn;
+        coEnemyCanXoa = true;
+
+        Debug.Log($"Lưu Enemy cần xóa tại vị trí spawn: {viTriSpawn}");
+    }
+
+    bool BiKet()
+    {
+        float quangDuong = Vector2.Distance(rb.position, lastPosition);
+        return quangDuong < nguongKet;
+    }
+
+    void QuayNguoc()
+    {
+        moveDir = -moveDir;
+        ResetThoiGian();
+    }
+
+    void ResetThoiGian()
+    {
+        thoiGianHuong = Random.Range(thoiGianDiToiThieu, thoiGianDoiHuongMax);
     }
 
     bool NeedChangeDirection()
     {
         Vector2 nextPos = rb.position + moveDir * checkDistance;
-
         if (nextPos.x < minX || nextPos.x > maxX ||
             nextPos.y < minY || nextPos.y > maxY)
-        {
             return true;
-        }
 
         RaycastHit2D hit = Physics2D.Raycast(
-            rb.position,
-            moveDir,
-            checkDistance,
-            obstacleLayer);
-
+            rb.position, moveDir, checkDistance, obstacleLayer);
         return hit.collider != null;
     }
 
     void ChooseDirection()
     {
-        switch (Random.Range(0, 4))
+        Vector2 newDir;
+        int attempts = 0;
+        do
         {
-            case 0: moveDir = Vector2.up; break;
-            case 1: moveDir = Vector2.down; break;
-            case 2: moveDir = Vector2.left; break;
-            case 3: moveDir = Vector2.right; break;
+            newDir = Random.Range(0, 4) switch
+            {
+                0 => Vector2.up,
+                1 => Vector2.down,
+                2 => Vector2.left,
+                _ => Vector2.right
+            };
+            attempts++;
         }
-    }
+        while (newDir == moveDir && attempts < 10);
 
-    void UpdateAnim()
-    {
-        if (currentSpeed <= 0) return;
-
-        if (moveDir == Vector2.up) PlayAnim("up");
-        else if (moveDir == Vector2.down) PlayAnim("down");
-        else if (moveDir == Vector2.left) PlayAnim("left");
-        else if (moveDir == Vector2.right) PlayAnim("right");
-    }
-
-    void PlayAnim(string state)
-    {
-        if (currentState == state) return;
-        currentState = state;
-        anim.Play(state);
+        moveDir = newDir;
     }
 
     bool DetectPlayer()
@@ -126,6 +182,22 @@ public class EnemyMove : MonoBehaviour
             moveDir = dir.y > 0 ? Vector2.up : Vector2.down;
 
         return true;
+    }
+
+    void UpdateAnim()
+    {
+        if (currentSpeed <= 0) return;
+        if (moveDir == Vector2.up) PlayAnim("up");
+        else if (moveDir == Vector2.down) PlayAnim("down");
+        else if (moveDir == Vector2.left) PlayAnim("left");
+        else if (moveDir == Vector2.right) PlayAnim("right");
+    }
+
+    void PlayAnim(string state)
+    {
+        if (currentState == state) return;
+        currentState = state;
+        anim.Play(state);
     }
 
     void OnDrawGizmosSelected()

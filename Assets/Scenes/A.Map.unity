@@ -438,6 +438,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   tenSceneMoi: Combat Processing
+  playerTag: Player
 --- !u!4 &672772748
 Transform:
   m_ObjectHideFlags: 0
@@ -625,11 +626,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6619321793614836737, guid: 49b076a86ebb3fc408a2cb3a50fa057b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 22.94
+      value: 25.53
       objectReference: {fileID: 0}
     - target: {fileID: 6619321793614836737, guid: 49b076a86ebb3fc408a2cb3a50fa057b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.38
+      value: 5.69
       objectReference: {fileID: 0}
     - target: {fileID: 6619321793614836737, guid: 49b076a86ebb3fc408a2cb3a50fa057b, type: 3}
       propertyPath: m_LocalPosition.z

@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: ccbc193a1b85d8141ad393dd7ca86559
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7737590227299135777
+    second: Mainh-Photoroom_0
+  - first:
+      213: -44763868799723447
+    second: Mainh-Photoroom_1
+  - first:
+      213: -8133640044026785582
+    second: Mainh-Photoroom_2
+  - first:
+      213: 4252307793979403834
+    second: Mainh-Photoroom_3
+  - first:
+      213: -3368266806407462729
+    second: Mainh-Photoroom_4
+  - first:
+      213: 8075794186310621010
+    second: Mainh-Photoroom_5
+  - first:
+      213: 8132754349595731382
+    second: Mainh-Photoroom_6
+  - first:
+      213: 2753311573487681574
+    second: Mainh-Photoroom_7
+  - first:
+      213: 8190007307179476474
+    second: Mainh-Photoroom_8
+  - first:
+      213: -2472856544630860240
+    second: Mainh-Photoroom_9
+  - first:
+      213: 5991259742333755469
+    second: Mainh-Photoroom_10
+  - first:
+      213: 8331904032026090733
+    second: Mainh-Photoroom_11
+  - first:
+      213: 2604049596545671369
+    second: Mainh-Photoroom_12
+  - first:
+      213: -8597815769293700269
+    second: Mainh-Photoroom_13
+  - first:
+      213: -1476154386663376050
+    second: Mainh-Photoroom_14
+  - first:
+      213: 3538917681283231358
+    second: Mainh-Photoroom_15
+  - first:
+      213: -3787868600147223550
+    second: Mainh-Photoroom_16
+  - first:
+      213: 6236917262124690634
+    second: Mainh-Photoroom_17
+  - first:
+      213: -5605972032152828449
+    second: Mainh-Photoroom_18
+  - first:
+      213: 8119031745116217215
+    second: Mainh-Photoroom_19
+  - first:
+      213: 814876747689884572
+    second: Mainh-Photoroom_20
+  - first:
+      213: -3784515305771014364
+    second: Mainh-Photoroom_21
+  - first:
+      213: -7781439890058891387
+    second: Mainh-Photoroom_22
+  - first:
+      213: 1780870369438726515
+    second: Mainh-Photoroom_23
+  - first:
+      213: 6481883796528522264
+    second: Mainh-Photoroom_24
+  - first:
+      213: -7758635696007093920
+    second: Mainh-Photoroom_25
+  - first:
+      213: 8561767496205368975
+    second: Mainh-Photoroom_26
+  - first:
+      213: 2556995894658406031
+    second: Mainh-Photoroom_27
+  - first:
+      213: -2312007438184066468
+    second: Mainh-Photoroom_28
+  - first:
+      213: 4134191330070923214
+    second: Mainh-Photoroom_29
+  - first:
+      213: -4698535051078845627
+    second: Mainh-Photoroom_30
+  - first:
+      213: 114418336770083900
+    second: Mainh-Photoroom_31
+  - first:
+      213: -8799105490670252480
+    second: Mainh-Photoroom_32
+  - first:
+      213: 5983340494138215698
+    second: Mainh-Photoroom_33
+  - first:
+      213: -4272862587663342188
+    second: Mainh-Photoroom_34
+  - first:
+      213: -4265861462495524752
+    second: Mainh-Photoroom_35
+  - first:
+      213: 8967078010571284557
+    second: Mainh-Photoroom_36
+  - first:
+      213: -3554466052675621591
+    second: Mainh-Photoroom_37
+  - first:
+      213: 3059948515098801820
+    second: Mainh-Photoroom_38
+  - first:
+      213: 2296460590941562453
+    second: Mainh-Photoroom_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mainh-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 604
+        width: 160
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde0d4c0fae8e9490800000000000000
+      internalID: -7737590227299135777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 604
+        width: 121
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9489b6d9f77f06ff0800000000000000
+      internalID: -44763868799723447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 601
+        width: 128
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d014ec49718f1f80800000000000000
+      internalID: -8133640044026785582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 601
+        width: 131
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e64cfa86b330b30800000000000000
+      internalID: 4252307793979403834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 608
+        width: 132
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b008577f238141d0800000000000000
+      internalID: -3368266806407462729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 608
+        width: 131
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257953a660cf21070800000000000000
+      internalID: 8075794186310621010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 601
+        width: 129
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5aa25edf85dd070800000000000000
+      internalID: 8132754349595731382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 599
+        width: 150
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62084b5d94ab53620800000000000000
+      internalID: 2753311573487681574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 604
+        width: 141
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5494cd040c8a170800000000000000
+      internalID: 8190007307179476474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 602
+        width: 164
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03617cc0316aeadd0800000000000000
+      internalID: -2472856544630860240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 405
+        width: 128
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40e6ea1efa352350800000000000000
+      internalID: 5991259742333755469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 405
+        width: 121
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec5f83a29ed0a370800000000000000
+      internalID: 8331904032026090733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 405
+        width: 122
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0aa9baf41732420800000000000000
+      internalID: 2604049596545671369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 404
+        width: 131
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3534ffa6c1c6ea880800000000000000
+      internalID: -8597815769293700269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 410
+        width: 137
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b7b450865a38be0800000000000000
+      internalID: -1476154386663376050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 410
+        width: 127
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e6c3291e2cc1130800000000000000
+      internalID: 3538917681283231358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 407
+        width: 133
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c5e50c399ce6bc0800000000000000
+      internalID: -3787868600147223550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 405
+        width: 150
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acca17e843bfd8650800000000000000
+      internalID: 6236917262124690634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 407
+        width: 142
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd581c273269332b0800000000000000
+      internalID: -5605972032152828449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 406
+        width: 126
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f95cf0b589ca070800000000000000
+      internalID: 8119031745116217215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 216
+        width: 122
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bf7c9a5160f4b00800000000000000
+      internalID: 814876747689884572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_21
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 217
+        width: 122
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4276d707163ba7bc0800000000000000
+      internalID: -3784515305771014364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_22
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 214
+        width: 126
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f2cf7d5a5c20490800000000000000
+      internalID: -7781439890058891387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_23
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 214
+        width: 125
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379f9616a2ce6b810800000000000000
+      internalID: 1780870369438726515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_24
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 217
+        width: 122
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814617f68f644f950800000000000000
+      internalID: 6481883796528522264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_25
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 217
+        width: 123
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061e4d501f9c35490800000000000000
+      internalID: -7758635696007093920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_26
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 215
+        width: 125
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e7ec4fc2281d670800000000000000
+      internalID: 8561767496205368975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 215
+        width: 135
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f861f39f7364c7320800000000000000
+      internalID: 2556995894658406031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_28
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 214
+        width: 133
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c525af80c791aefd0800000000000000
+      internalID: -2312007438184066468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_29
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 215
+        width: 130
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7806e5c199f5930800000000000000
+      internalID: 4134191330070923214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 155
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b39b3d3437bceb0800000000000000
+      internalID: -4698535051078845627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_31
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 16
+        width: 122
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cc8fefede769100800000000000000
+      internalID: 114418336770083900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_32
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 16
+        width: 119
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e09670d2c43e580800000000000000
+      internalID: -8799105490670252480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_33
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 15
+        width: 125
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d81537a78190350800000000000000
+      internalID: 5983340494138215698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_34
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 15
+        width: 120
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49525487d1eb3b4c0800000000000000
+      internalID: -4272862587663342188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_35
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 20
+        width: 121
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0780de2f99d9cc4c0800000000000000
+      internalID: -4265861462495524752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_36
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 17
+        width: 122
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d406155e0f5717c70800000000000000
+      internalID: 8967078010571284557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_37
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 15
+        width: 127
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92da51c15fffbaec0800000000000000
+      internalID: -3554466052675621591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_38
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 17
+        width: 128
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96b27156fe177a20800000000000000
+      internalID: 3059948515098801820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mainh-Photoroom_39
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 16
+        width: 125
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55661c38dbaaedf10800000000000000
+      internalID: 2296460590941562453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mainh-Photoroom_0: -7737590227299135777
+      Mainh-Photoroom_1: -44763868799723447
+      Mainh-Photoroom_10: 5991259742333755469
+      Mainh-Photoroom_11: 8331904032026090733
+      Mainh-Photoroom_12: 2604049596545671369
+      Mainh-Photoroom_13: -8597815769293700269
+      Mainh-Photoroom_14: -1476154386663376050
+      Mainh-Photoroom_15: 3538917681283231358
+      Mainh-Photoroom_16: -3787868600147223550
+      Mainh-Photoroom_17: 6236917262124690634
+      Mainh-Photoroom_18: -5605972032152828449
+      Mainh-Photoroom_19: 8119031745116217215
+      Mainh-Photoroom_2: -8133640044026785582
+      Mainh-Photoroom_20: 814876747689884572
+      Mainh-Photoroom_21: -3784515305771014364
+      Mainh-Photoroom_22: -7781439890058891387
+      Mainh-Photoroom_23: 1780870369438726515
+      Mainh-Photoroom_24: 6481883796528522264
+      Mainh-Photoroom_25: -7758635696007093920
+      Mainh-Photoroom_26: 8561767496205368975
+      Mainh-Photoroom_27: 2556995894658406031
+      Mainh-Photoroom_28: -2312007438184066468
+      Mainh-Photoroom_29: 4134191330070923214
+      Mainh-Photoroom_3: 4252307793979403834
+      Mainh-Photoroom_30: -4698535051078845627
+      Mainh-Photoroom_31: 114418336770083900
+      Mainh-Photoroom_32: -8799105490670252480
+      Mainh-Photoroom_33: 5983340494138215698
+      Mainh-Photoroom_34: -4272862587663342188
+      Mainh-Photoroom_35: -4265861462495524752
+      Mainh-Photoroom_36: 8967078010571284557
+      Mainh-Photoroom_37: -3554466052675621591
+      Mainh-Photoroom_38: 3059948515098801820
+      Mainh-Photoroom_39: 2296460590941562453
+      Mainh-Photoroom_4: -3368266806407462729
+      Mainh-Photoroom_5: 8075794186310621010
+      Mainh-Photoroom_6: 8132754349595731382
+      Mainh-Photoroom_7: 2753311573487681574
+      Mainh-Photoroom_8: 8190007307179476474
+      Mainh-Photoroom_9: -2472856544630860240
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

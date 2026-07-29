@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 4e7f5325ddbb556458ec17faf270487e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7192173382796547096
+    second: main-removebg-preview_0
+  - first:
+      213: 3317216168209287870
+    second: main-removebg-preview_1
+  - first:
+      213: -1991416514548354350
+    second: main-removebg-preview_2
+  - first:
+      213: -5570630461618679047
+    second: main-removebg-preview_3
+  - first:
+      213: -273909808071660952
+    second: main-removebg-preview_4
+  - first:
+      213: -6064913882688915918
+    second: main-removebg-preview_5
+  - first:
+      213: 8194423829378914931
+    second: main-removebg-preview_6
+  - first:
+      213: 150986335780587757
+    second: main-removebg-preview_7
+  - first:
+      213: -4515350322227012570
+    second: main-removebg-preview_8
+  - first:
+      213: 1324161913438502371
+    second: main-removebg-preview_9
+  - first:
+      213: -151674369856639399
+    second: main-removebg-preview_10
+  - first:
+      213: -4599520846047365089
+    second: main-removebg-preview_11
+  - first:
+      213: -1905338832819336387
+    second: main-removebg-preview_12
+  - first:
+      213: 3012415964754069125
+    second: main-removebg-preview_13
+  - first:
+      213: 905244514044474396
+    second: main-removebg-preview_14
+  - first:
+      213: 369898795576470326
+    second: main-removebg-preview_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: main-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 374
+        width: 61
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8149b9cf59bbfc360800000000000000
+      internalID: 7192173382796547096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 374
+        width: 60
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba0c45978e190e20800000000000000
+      internalID: 3317216168209287870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 374
+        width: 59
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2bf722b311d54e0800000000000000
+      internalID: -1991416514548354350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 374
+        width: 60
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f29f301c1521b2b0800000000000000
+      internalID: -5570630461618679047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 254
+        width: 60
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86aa4651b70e23cf0800000000000000
+      internalID: -273909808071660952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 252
+        width: 60
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236fdfcf4f815dba0800000000000000
+      internalID: -6064913882688915918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 254
+        width: 60
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a50219e0178b170800000000000000
+      internalID: 8194423829378914931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 252
+        width: 60
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8c32eb549681200800000000000000
+      internalID: 150986335780587757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 135
+        width: 62
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c96372ec04651c0800000000000000
+      internalID: -4515350322227012570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 136
+        width: 62
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed7a9b9e3e506210800000000000000
+      internalID: 1324161913438502371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 137
+        width: 62
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ee927d6f425edf0800000000000000
+      internalID: -151674369856639399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 135
+        width: 62
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18b75ae8283b20c0800000000000000
+      internalID: -4599520846047365089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 12
+        width: 61
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bcb0d2d60ee85e0800000000000000
+      internalID: -1905338832819336387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 12
+        width: 60
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586c1e60c504ec920800000000000000
+      internalID: 3012415964754069125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 12
+        width: 62
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14fd7ed613109c00800000000000000
+      internalID: 905244514044474396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: main-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 12
+        width: 62
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b2e29aef4222500800000000000000
+      internalID: 369898795576470326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      main-removebg-preview_0: 7192173382796547096
+      main-removebg-preview_1: 3317216168209287870
+      main-removebg-preview_10: -151674369856639399
+      main-removebg-preview_11: -4599520846047365089
+      main-removebg-preview_12: -1905338832819336387
+      main-removebg-preview_13: 3012415964754069125
+      main-removebg-preview_14: 905244514044474396
+      main-removebg-preview_15: 369898795576470326
+      main-removebg-preview_2: -1991416514548354350
+      main-removebg-preview_3: -5570630461618679047
+      main-removebg-preview_4: -273909808071660952
+      main-removebg-preview_5: -6064913882688915918
+      main-removebg-preview_6: 8194423829378914931
+      main-removebg-preview_7: 150986335780587757
+      main-removebg-preview_8: -4515350322227012570
+      main-removebg-preview_9: 1324161913438502371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -12,7 +12,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Combat Processing.unity
     guid: 471cf883b19cd9543b9e3589f81e0c11
   - enabled: 1
-    path: Assets/Menu/ui.unity
+    path: Assets/Scenes/ui.unity
     guid: 49a4e2db01de8454dba60e754c7a85b9
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

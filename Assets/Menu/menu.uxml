@@ -1,5 +1,26 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
-    <ui:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Menu/nen.jpg?fileID=2800000&amp;guid=d14e645c2b7b31849a0ced36be2bf7cd&amp;type=3#nen&quot;); position: relative;">
-        <ui:Button name="play" style="align-items: center; align-self: center; position: absolute; top: 321px; left: 622px; height: 120px; width: 274px; background-image: url(&quot;project://database/Assets/Menu/nutt.jpg?fileID=2800000&amp;guid=34f6b3d5cb740f0448919803d901419f&amp;type=3#nutt&quot;);" />
+    <ui:VisualElement name="Background" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Menu/nen.jpg?fileID=2800000&amp;guid=d14e645c2b7b31849a0ced36be2bf7cd&amp;type=3#nen&quot;); position: absolute; top: 0; right: 0; bottom: 0; left: 0;">
+        <ui:Button name="start" style="align-self: center; justify-content: center; align-items: center; height: 95px; width: 278px; background-image: url(&quot;project://database/Assets/Menu/nutt.jpg?fileID=2800000&amp;guid=34f6b3d5cb740f0448919803d901419f&amp;type=3#nutt&quot;); position: absolute; top: 344px; left: 614px;" />
+        <ui:Button name="continue" style="align-items: center; justify-content: center; align-self: center; position: absolute; top: 451px; left: 614px; height: 94px; width: 277px; background-image: url(&quot;project://database/Assets/Menu/nu%CC%81t%20continue.jpg?fileID=2800000&amp;guid=9445b4fcafa398847bab3069708b94cc&amp;type=3#nút continue&quot;);" />
+        <ui:Button name="options" style="align-items: center; justify-content: center; align-self: center; position: absolute; top: 559px; left: 614px; height: 94px; width: 277px; background-image: url(&quot;project://database/Assets/Menu/options.png?fileID=2800000&amp;guid=0f54a61be0e3fd54291decac2df61a55&amp;type=3#options&quot;);" />
+        <ui:Button name="exit" style="align-items: center; justify-content: center; align-self: center; position: absolute; top: 669px; left: 616px; height: 94px; width: 277px; background-image: url(&quot;project://database/Assets/Menu/exit.png?fileID=2800000&amp;guid=c2214b8f84464704e883f7980ce8baf3&amp;type=3#exit&quot;);" />
+    </ui:VisualElement>
+    <ui:VisualElement name="ContinuePanel" style="flex-grow: 1; position: absolute; top: 0; left: 0; bottom: 0; right: 0; display: flex; background-image: url(&quot;project://database/Assets/Menu/save%201.jpg?fileID=2800000&amp;guid=bedd306a0677d004ca80382f59c539e8&amp;type=3#save 1&quot;);">
+        <ui:Label text="Chọn Lưu" name="continue-title" style="font-size: 20px; align-items: center; align-self: center; justify-content: center; position: absolute; top: 449px; left: 128px; height: 92px; width: 396px; -unity-text-align: upper-center; color: rgb(255, 255, 255); display: flex;" />
+        <ui:VisualElement name="save-container" style="flex-grow: 1; width: 1881px; height: 1039px; position: absolute; top: 41px; left: 31px;">
+            <ui:Button name="save-slot-1" style="position: absolute; top: 521px; left: 75px; height: 125px; width: 220px; background-image: url(&quot;project://database/Assets/Menu/Gemini_Generated_Image_vren19vren19vren.png?fileID=2800000&amp;guid=d0bcaf71bc698de47ae624ddbdd0d6ca&amp;type=3#Gemini_Generated_Image_vren19vren19vren&quot;);">
+                <ui:Label text="Lưu 1" name="save-name-1" tabindex="0" />
+            </ui:Button>
+            <ui:Button name="save-slot-2" style="position: absolute; top: 521px; left: 299px; width: 220px; height: 125px; background-image: url(&quot;project://database/Assets/Menu/Gemini_Generated_Image_in3brqin3brqin3b.png?fileID=2800000&amp;guid=e315eb66a34b6da4da95c7a9c775b643&amp;type=3#Gemini_Generated_Image_in3brqin3brqin3b&quot;);">
+                <ui:Label text="Lưu 2" name="save-name-2" selectable="true" />
+            </ui:Button>
+            <ui:Button name="save-slot-3" style="position: absolute; top: 649px; left: 75px; width: 220px; height: 125px; background-image: url(&quot;project://database/Assets/Menu/Gemini_Generated_Image_emmnj7emmnj7emmn.png?fileID=2800000&amp;guid=68432e87ae2749b4eb47362c0f0ed6db&amp;type=3#Gemini_Generated_Image_emmnj7emmnj7emmn&quot;);">
+                <ui:Label text="Lưu 3" name="save-name-4" selectable="false" />
+            </ui:Button>
+            <ui:Button name="save-slot-4" style="position: absolute; top: 649px; left: 299px; width: 220px; height: 125px; background-image: url(&quot;project://database/Assets/Menu/Gemini_Generated_Image_ikaawhikaawhikaa.png?fileID=2800000&amp;guid=15c9c8610589ca2408d91684cc38a5c4&amp;type=3#Gemini_Generated_Image_ikaawhikaawhikaa&quot;);">
+                <ui:Label text="Lưu 4" name="save-name-4" selectable="false" />
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:Button text="Back" name="back" style="align-items: center; justify-content: center; align-self: center; position: absolute; top: 117px; left: 80px; height: 76px; width: 277px; background-image: url(&quot;project://database/Assets/Menu/Gemini_Generated_Image_8v0oi8v0oi8v0oi8.png?fileID=2800000&amp;guid=693f2eda42195c94fb67e2a2ba51abb5&amp;type=3#Gemini_Generated_Image_8v0oi8v0oi8v0oi8&quot;);" />
     </ui:VisualElement>
 </ui:UXML>

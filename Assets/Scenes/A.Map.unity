@@ -1999,10 +1999,10 @@ RectTransform:
   - {fileID: 1881672535}
   m_Father: {fileID: 1795633211}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.01814583, y: 0.30874074}
-  m_AnchorMax: {x: 0.39000002, y: 0.95225924}
-  m_AnchoredPosition: {x: -7.205078, y: 4.807495}
-  m_SizeDelta: {x: 14.41, y: 9.615}
+  m_AnchorMin: {x: 0.01814583, y: 0}
+  m_AnchorMax: {x: 1, y: 0.95225924}
+  m_AnchoredPosition: {x: -17.419983, y: 25.78003}
+  m_SizeDelta: {x: 34.84, y: 51.56}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &1555469388
 PrefabInstance:
